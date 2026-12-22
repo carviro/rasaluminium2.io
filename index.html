@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAS Glass &amp; Aluminium</title>
+<meta name="claude:search" content="Business website for a glass and aluminium shop and workshop. Shows services (aluminium doors, folding and sliding doors, windows, showers, putty glazing, mirrors), a photo gallery with lightbox, accessibility and payment info, and contact details with a map link. Bold red and navy design; similar to a local trades or small-business landing page.">
+<meta name="description" content="RAS Glass &amp; Aluminium – aluminium doors, windows, folding and sliding doors, showers, putty glazing and mirrors. Call 063 121 0389.">
+<meta name="theme-color" content="#14275c">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="img/favicon-64.png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+:root{--navy:#14275c;--navy2:#0c1a40;--red:#e31b23;--red2:#b9121a;--ink:#1c2236;--mut:#5b6379;--bg:#f5f7fb;--card:#fff;--r:18px;--sh:0 10px 30px rgba(20,39,92,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+svg.f{fill:currentColor;stroke:none}
+
+/* nav */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s;background:rgba(255,255,255,.0)}
+header.s{background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 2px 20px rgba(20,39,92,.12)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:#fff;letter-spacing:.2px}
+header.s .brand{color:var(--navy)}
+.brand img{height:46px;width:46px;border-radius:11px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.brand small{display:block;font-size:.66rem;font-weight:700;color:var(--red);letter-spacing:2px;text-transform:uppercase;line-height:1}
+header:not(.s) .brand small{color:#ffb3b6}
+.brand b{font-size:1.25rem;line-height:1.1;display:block}
+nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+nav a.l{font-weight:600;font-size:.95rem;color:#fff;opacity:.92;position:relative}
+header.s nav a.l{color:var(--ink)}
+nav a.l:after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--red);transition:.25s}
+nav a.l:hover:after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:999px;font-weight:700;font-size:.97rem;border:2px solid transparent;transition:.25s;cursor:pointer}
+.btn svg{font-size:1.15em}
+.btn.red{background:var(--red);color:#fff;box-shadow:0 8px 22px rgba(227,27,35,.38)}
+.btn.red:hover{background:var(--red2);transform:translateY(-2px)}
+.btn.ghost{border-color:rgba(255,255,255,.7);color:#fff}
+.btn.ghost:hover{background:#fff;color:var(--navy)}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.navy:hover{background:var(--navy2);transform:translateY(-2px)}
+.btn.wa{background:#25d366;color:#fff;box-shadow:0 8px 22px rgba(37,211,102,.35)}
+.btn.wa:hover{background:#1ebe5a;transform:translateY(-2px)}
+.burger{display:none;background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer}
+header.s .burger{color:var(--navy)}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;color:#fff;background:var(--navy2);overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,rgba(12,26,64,.95) 0%,rgba(12,26,64,.78) 45%,rgba(12,26,64,.25) 100%)}
+.hero:after{content:"";z-index:1;position:absolute;right:-190px;top:-190px;width:420px;height:420px;background:var(--red);transform:rotate(45deg);opacity:.9;border-radius:40px}
+.hero .wrap{position:relative;z-index:2;padding-top:110px;padding-bottom:90px}
+.tag{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:7px 16px;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(227,27,35,.35)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.05;font-weight:900;margin:22px 0 18px;max-width:760px}
+.hero h1 em{font-style:normal;color:#ff5a61}
+.hero p{font-size:1.2rem;max-width:560px;opacity:.92}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.chip{display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:600;background:rgba(255,255,255,.12);padding:8px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.2)}
+.chip svg{color:#ff7077;font-size:1.1rem}
+
+/* sections */
+section{padding:96px 0}
+.eyebrow{color:var(--red);font-weight:800;letter-spacing:3px;font-size:.8rem;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:28px;height:3px;background:var(--red);border-radius:3px}
+h2{font-size:clamp(1.9rem,4vw,2.9rem);font-weight:900;color:var(--navy);line-height:1.12;margin:10px 0 14px}
+.lead{color:var(--mut);font-size:1.08rem;max-width:640px}
+.center{text-align:center}.center .eyebrow{justify-content:center}.center .lead{margin:0 auto}
+
+/* strip */
+.strip{background:var(--navy);color:#fff;padding:0}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.st{padding:30px 20px;display:flex;align-items:center;gap:14px;border-right:1px solid rgba(255,255,255,.12)}
+.st:last-child{border:0}
+.st svg{font-size:2rem;color:#ff6a70}
+.st b{display:block;font-size:1.02rem}.st span{font-size:.85rem;opacity:.75}
+
+/* services */
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:26px;margin-top:50px}
+.grid .svc{flex:0 1 calc((100% - 52px)/3);min-width:270px}
+.svc{background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);transition:.35s;position:relative}
+.svc:hover{transform:translateY(-8px);box-shadow:0 20px 44px rgba(20,39,92,.2)}
+.svc .ph{height:190px;overflow:hidden}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.svc:hover .ph img{transform:scale(1.08)}
+.svc .ic{position:absolute;top:158px;left:22px;width:54px;height:54px;border-radius:15px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:1.6rem;box-shadow:0 8px 18px rgba(227,27,35,.4);border:3px solid #fff}
+.svc .tx{padding:38px 24px 26px}
+.svc h3{color:var(--navy);font-size:1.2rem;margin-bottom:6px}
+.svc p{color:var(--mut);font-size:.95rem}
+
+/* about */
+.about{background:var(--bg)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.collage{position:relative;height:520px}
+.collage img{position:absolute;object-fit:cover;border-radius:20px;box-shadow:var(--sh);border:6px solid #fff}
+.collage .a{width:68%;height:68%;left:0;top:0}
+.collage .b{width:56%;height:46%;right:0;bottom:0}
+.collage .badge{position:absolute;left:8%;bottom:6%;background:var(--red);color:#fff;border-radius:18px;padding:18px 22px;box-shadow:0 14px 30px rgba(227,27,35,.4);font-weight:800;line-height:1.2;z-index:3}
+.collage .badge span{display:block;font-size:.78rem;font-weight:600;opacity:.9}
+ul.ticks{list-style:none;margin:24px 0 30px;display:grid;gap:12px}
+ul.ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+ul.ticks svg{color:#fff;background:var(--red);border-radius:50%;padding:4px;font-size:1.4rem;margin-top:1px}
+
+/* gallery */
+.gal{columns:4 230px;column-gap:16px;margin-top:46px}
+.gal a{display:block;margin-bottom:16px;border-radius:14px;overflow:hidden;position:relative;cursor:zoom-in;break-inside:avoid;box-shadow:0 6px 18px rgba(20,39,92,.12)}
+.gal img{width:100%;transition:.5s}
+.gal a:hover img{transform:scale(1.07)}
+.gal a:after{content:"+";position:absolute;inset:0;background:rgba(20,39,92,.55);color:#fff;font-size:2.6rem;display:grid;place-items:center;opacity:0;transition:.3s}
+.gal a:hover:after{opacity:1}
+.lb{position:fixed;inset:0;background:rgba(6,12,30,.94);z-index:100;display:none;place-items:center;padding:30px}
+.lb.o{display:grid}
+.lb img{max-height:88vh;max-width:94vw;border-radius:12px}
+.lb button{position:absolute;background:rgba(255,255,255,.14);border:0;color:#fff;width:50px;height:50px;border-radius:50%;font-size:1.5rem;cursor:pointer}
+.lb button:hover{background:var(--red)}
+.lb .x{top:20px;right:20px}.lb .p{left:20px;top:50%}.lb .n{right:20px;top:50%}
+
+/* info */
+.info{background:linear-gradient(135deg,var(--navy2),var(--navy));color:#fff}
+.info h2{color:#fff}.info .lead{color:#c8d0e8}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:46px}
+.box{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:34px}
+.box h3{display:flex;align-items:center;gap:12px;font-size:1.35rem;margin-bottom:20px}
+.box h3 svg{font-size:1.9rem;color:#ff6a70}
+.box ul{list-style:none;display:grid;gap:12px}
+.box li{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.08);padding:14px 16px;border-radius:12px;font-weight:600}
+.box li svg{font-size:1.4rem;color:#4ade80}
+
+/* contact */
+.contact{background:var(--bg)}
+.cgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:34px;margin-top:46px}
+.clist{display:grid;gap:16px}
+.crow{display:flex;gap:16px;align-items:center;background:#fff;padding:20px 22px;border-radius:var(--r);box-shadow:var(--sh);transition:.3s}
+.crow:hover{transform:translateX(6px)}
+.crow .ci{width:54px;height:54px;border-radius:15px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:1.5rem;flex:none}
+.crow .ci.r{background:var(--red)}.crow .ci.g{background:#25d366}
+.crow small{display:block;color:var(--mut);font-size:.78rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase}
+.crow b{font-size:1.15rem;color:var(--navy);word-break:break-word}
+.map{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--sh);min-height:420px;background:linear-gradient(160deg,#dfe7f7,#eef2fb);display:grid;place-items:center;text-align:center;padding:40px}
+.map:before{content:"";position:absolute;inset:0;opacity:.55;background:
+ linear-gradient(90deg,transparent 49%,#c3cde6 49%,#c3cde6 51%,transparent 51%) 0 0/90px 90px,
+ linear-gradient(0deg,transparent 49%,#c3cde6 49%,#c3cde6 51%,transparent 51%) 0 0/90px 90px,
+ linear-gradient(35deg,transparent 48%,#fff 48%,#fff 52%,transparent 52%) 0 0/220px 220px}
+.map>div{position:relative}
+.pin{width:92px;height:92px;margin:0 auto 18px;background:var(--red);color:#fff;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);display:grid;place-items:center;box-shadow:0 18px 34px rgba(227,27,35,.5);animation:bob 2.2s ease-in-out infinite}
+.pin svg{transform:rotate(45deg);font-size:2.6rem}
+@keyframes bob{50%{transform:rotate(-45deg) translate(6px,-6px)}}
+.map h3{color:var(--navy);font-size:1.6rem}.map p{color:var(--mut);margin:6px 0 22px}
+
+footer{background:var(--navy2);color:#aab4d0;padding:44px 0 30px;text-align:center}
+footer img{height:64px;margin:0 auto 14px;border-radius:14px}
+footer b{color:#fff;font-size:1.15rem;display:block}
+footer .lk{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin:18px 0;font-weight:600}
+footer .lk a:hover{color:#fff}
+footer small{opacity:.7}
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:1.9rem;box-shadow:0 10px 26px rgba(37,211,102,.5);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.rv{opacity:0;transform:translateY(30px);transition:.8s}.rv.v{opacity:1;transform:none}
+
+@media(max-width:900px){
+ .strip .wrap{grid-template-columns:1fr 1fr}.st{border-bottom:1px solid rgba(255,255,255,.12)}
+ .two,.cards,.cgrid{grid-template-columns:1fr}.collage{height:420px}
+ .burger{display:block}
+ nav ul{position:absolute;top:74px;left:0;right:0;background:#fff;flex-direction:column;padding:22px;gap:18px;display:none;box-shadow:0 18px 30px rgba(0,0,0,.15)}
+ nav ul.o{display:flex}nav ul a.l{color:var(--ink)!important}
+ .hero:after{width:240px;height:240px;right:-110px;top:-90px}
+ section{padding:70px 0}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+<defs>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+ <symbol id="phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.500 8.500 0 0 1-12.600 7.400L3 20.500l1.600-5A8.500 8.500 0 1 1 21 11.500z"/><path fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" d="M9.200 8.200c.3-.5.800-.4 1 0l.8 1.600c.1.300 0 .5-.2.700l-.5.600c.7 1.300 1.700 2.200 3 2.800l.6-.6c.2-.2.500-.3.800-.1l1.500.8c.4.200.4.700.1 1.100-.7.900-1.700 1-2.700.7-2.600-.8-4.700-2.900-5.400-5.300-.2-.9.300-1.800 1-2.300z"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
+ <symbol id="wheel" viewBox="0 0 24 24"><circle cx="12" cy="4" r="1.800"/><path d="M12 7.500v6h5l2.500 5.500M12 10.500h4.500M8.500 11A5.500 5.500 0 1 0 15 19"/></symbol>
+ <symbol id="car" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M10 17V7h3.200a3 3 0 0 1 0 6H10"/></symbol>
+ <symbol id="card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.500"/><path d="M2 10h20M6 15h4"/></symbol>
+ <symbol id="seat" viewBox="0 0 24 24"><path d="M7 3v9h9l3 7M7 12v6a3 3 0 0 0 3 3h4"/></symbol>
+ <symbol id="alu" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4-9-4zM3 12l9 4 9-4M3 17l9 4 9-4"/></symbol>
+ <symbol id="fold" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1.500"/><path d="M8 3v18M13 3l-2.500 18M18 3v18"/></symbol>
+ <symbol id="slide" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1.500"/><path d="M12 4v16M8 12H5.500m2.500 0-1.500-1.500M8 12l-1.500 1.500M16 12h2.500m-2.500 0 1.500-1.500M16 12l1.500 1.500"/></symbol>
+ <symbol id="win" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.500"/><path d="M4 12h16M12 3v18"/></symbol>
+ <symbol id="shower" viewBox="0 0 24 24"><path d="M4 21V6a3 3 0 0 1 3-3h4M11 3a5 5 0 0 1 5 5M7 8h11l-1 2H8zM9 13v1.500M12 13v3M15 13v1.500M18 17v1.500"/></symbol>
+ <symbol id="glaze" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="m8 16 8-8M8 11l3-3M13 16l3-3"/></symbol>
+ <symbol id="mirror" viewBox="0 0 24 24"><ellipse cx="12" cy="10" rx="6.500" ry="8"/><path d="M8.500 7.500a4.500 4.500 0 0 1 3-1.800M12 18v4M8 22h8"/></symbol>
+ <symbol id="shield" viewBox="0 0 24 24"><path d="M12 22s8-3.500 8-10V5l-8-3-8 3v7c0 6.500 8 10 8 10z"/><path d="m8.500 12 2.500 2.500 4.500-5"/></symbol>
+</defs>
+</svg>
+
+<header id="hd">
+ <div class="wrap nav">
+  <a href="#top" class="brand"><img src="img/favicon-64.png" alt="RAS logo"><span><b>RAS</b><small>Glass &amp; Aluminium</small></span></a>
+  <nav>
+   <ul id="menu">
+    <li><a class="l" href="#services">Services</a></li>
+    <li><a class="l" href="#about">About</a></li>
+    <li><a class="l" href="#gallery">Gallery</a></li>
+    <li><a class="l" href="#info">Visit &amp; Pay</a></li>
+    <li><a class="l" href="#contact">Contact</a></li>
+    <li><a class="btn red" href="tel:0631210389"><svg class="i"><use href="#phone"/></svg>063 121 0389</a></li>
+   </ul>
+  </nav>
+  <button class="burger" id="bg" aria-label="Menu">☰</button>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <video autoplay muted loop playsinline preload="auto" poster="img/p13.jpg" aria-hidden="true"><source src="video/hero.mp4" type="video/mp4"></video>
+ <div class="wrap">
+  <span class="tag"><i></i> Quality Glass &amp; Aluminium</span>
+  <h1>Doors, windows &amp; glass <em>built to last.</em></h1>
+  <p>From folding and sliding doors to frameless showers and mirrors – RAS Glass &amp; Aluminium makes, fits and finishes it all, with a workshop right behind our shop front.</p>
+  <p style="margin-top:14px;font-weight:600;font-size:1rem"><span style="color:#ff7077">●</span> 636 Trichardt Rd, Beyers Park, Boksburg</p>
+  <div class="cta">
+   <a class="btn red" href="tel:0631210389"><svg class="i"><use href="#phone"/></svg>Call 063 121 0389</a>
+   <a class="btn wa" href="https://wa.me/27631210389" target="_blank" rel="noopener"><svg class="i f"><use href="#wa"/></svg>WhatsApp us</a>
+   <a class="btn ghost" href="https://maps.app.goo.gl/Z5QetHGnD6jTeL2G7" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Find our shop</a>
+  </div>
+  <div class="chips">
+   <span class="chip"><svg class="i"><use href="#check"/></svg>All types of aluminium</span>
+   <span class="chip"><svg class="i"><use href="#check"/></svg>Made &amp; fitted</span>
+   <span class="chip"><svg class="i"><use href="#check"/></svg>Card payments accepted</span>
+  </div>
+ </div>
+</div>
+
+<div class="strip">
+ <div class="wrap">
+  <div class="st"><svg class="i"><use href="#alu"/></svg><div><b>All Aluminium</b><span>Every type, every finish</span></div></div>
+  <div class="st"><svg class="i"><use href="#shield"/></svg><div><b>Quality fitting</b><span>Professional installers</span></div></div>
+  <div class="st"><svg class="i"><use href="#wheel"/></svg><div><b>Accessible</b><span>Wheelchair-friendly</span></div></div>
+  <div class="st"><svg class="i"><use href="#card"/></svg><div><b>Pay by card</b><span>Credit &amp; debit</span></div></div>
+ </div>
+</div>
+
+<section id="services">
+ <div class="wrap">
+  <div class="center rv">
+   <div class="eyebrow">What we do</div>
+   <h2>Our Services</h2>
+   <p class="lead">Everything glass and aluminium for your home or business – manufactured in our own workshop.</p>
+  </div>
+  <div class="grid">
+   <article class="svc rv"><div class="ph"><img src="img/p14.jpg" alt="Glass and aluminium workshop" loading="lazy"></div><div class="ic"><svg class="i"><use href="#alu"/></svg></div><div class="tx"><h3>All Aluminium</h3><p>Custom aluminium work of every type, cut and assembled in our workshop.</p></div></article>
+   <article class="svc rv"><div class="ph"><img src="img/p04.jpg" alt="Blue aluminium folding doors" loading="lazy"></div><div class="ic"><svg class="i"><use href="#fold"/></svg></div><div class="tx"><h3>Folding Doors</h3><p>Open up your living space with smooth, stylish aluminium folding doors.</p></div></article>
+   <article class="svc rv"><div class="ph"><img src="img/p17.jpg" alt="Sliding doors" loading="lazy"></div><div class="ic"><svg class="i"><use href="#slide"/></svg></div><div class="tx"><h3>Sliding Doors</h3><p>Space-saving sliding doors and panels with a clean modern look.</p></div></article>
+   <article class="svc rv"><div class="ph"><img src="img/p11.jpg" alt="Aluminium windows" loading="lazy"></div><div class="ic"><svg class="i"><use href="#win"/></svg></div><div class="tx"><h3>Windows</h3><p>Aluminium windows in black, white and bronze – made to your exact size.</p></div></article>
+   <article class="svc rv"><div class="ph"><img src="img/p07.jpg" alt="Frameless glass shower" loading="lazy"></div><div class="ic"><svg class="i"><use href="#shower"/></svg></div><div class="tx"><h3>Showers</h3><p>Frameless glass shower enclosures that make any bathroom feel premium.</p></div></article>
+   <article class="svc rv"><div class="ph"><img src="img/p01.jpg" alt="Glazing installation" loading="lazy"></div><div class="ic"><svg class="i"><use href="#glaze"/></svg></div><div class="tx"><h3>Putty Glazing</h3><p>Traditional putty glazing and glass replacement, neatly finished.</p></div></article>
+   <article class="svc rv"><div class="ph"><img src="img/p16.jpg" alt="Framed mirrors and glass" loading="lazy"></div><div class="ic"><svg class="i"><use href="#mirror"/></svg></div><div class="tx"><h3>Mirrors</h3><p>Cut-to-size and framed mirrors for homes, salons and shops.</p></div></article>
+   <article class="svc rv"><div class="ph"><img src="img/p06.jpg" alt="Installing a pivot door" loading="lazy"></div><div class="ic"><svg class="i"><use href="#shield"/></svg></div><div class="tx"><h3>Supply &amp; Installation</h3><p>Our team measures, supplies and installs – a tidy job from start to finish.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <div class="wrap two">
+  <div class="collage rv">
+   <img class="a" src="img/p03.jpg" alt="RAS Glass &amp; Aluminium shop front" loading="lazy">
+   <img class="b" src="img/p05.jpg" alt="Glass patio enclosure" loading="lazy">
+   <div class="badge">RAS<span>Glass &amp; Aluminium</span></div>
+  </div>
+  <div class="rv">
+   <div class="eyebrow">About us</div>
+   <h2>Your local glass &amp; aluminium specialists</h2>
+   <p class="lead">RAS Glass &amp; Aluminium is a working shop and workshop where every frame is measured, cut and assembled by hand. Walk in, see samples on display, and talk to the people who will actually build your project.</p>
+   <ul class="ticks">
+    <li><svg class="i"><use href="#check"/></svg>Made-to-measure doors, windows and glass</li>
+    <li><svg class="i"><use href="#check"/></svg>Own workshop – fast turnaround and fair pricing</li>
+    <li><svg class="i"><use href="#check"/></svg>Wheelchair-accessible parking and entrance</li>
+    <li><svg class="i"><use href="#check"/></svg>Pay easily with credit or debit card</li>
+   </ul>
+   <a class="btn navy" href="#contact">Get a quote</a>
+  </div>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="wrap">
+  <div class="center rv">
+   <div class="eyebrow">Our work</div>
+   <h2>Projects &amp; Workshop</h2>
+   <p class="lead">A look at recent installations, our shop and the workshop where it all happens. Tap any photo to enlarge.</p>
+  </div>
+  <div class="gal" id="gal">
+   <a href="img/p00.jpg"><img src="img/p00.jpg" alt="RAS shop front" loading="lazy"></a>
+   <a href="img/p13.jpg"><img src="img/p13.jpg" alt="Blue folding doors by the pool" loading="lazy"></a>
+   <a href="img/p06.jpg"><img src="img/p06.jpg" alt="Pivot door installation" loading="lazy"></a>
+   <a href="img/p02.jpg"><img src="img/p02.jpg" alt="Folding doors installation" loading="lazy"></a>
+   <a href="img/p18.jpg"><img src="img/p18.jpg" alt="Shop on the street" loading="lazy"></a>
+   <a href="img/p07.jpg"><img src="img/p07.jpg" alt="Glass shower" loading="lazy"></a>
+   <a href="img/p04.jpg"><img src="img/p04.jpg" alt="Folding doors" loading="lazy"></a>
+   <a href="img/p16.jpg"><img src="img/p16.jpg" alt="Windows and mirrors" loading="lazy"></a>
+   <a href="img/p10.jpg"><img src="img/p10.jpg" alt="Blue folding doors interior" loading="lazy"></a>
+   <a href="img/p05.jpg"><img src="img/p05.jpg" alt="Glass enclosure" loading="lazy"></a>
+   <a href="img/p15.jpg"><img src="img/p15.jpg" alt="Team fitting doors" loading="lazy"></a>
+   <a href="img/p08.jpg"><img src="img/p08.jpg" alt="Aluminium profiles in workshop" loading="lazy"></a>
+   <a href="img/p11.jpg"><img src="img/p11.jpg" alt="Window frames" loading="lazy"></a>
+   <a href="img/p09.jpg"><img src="img/p09.jpg" alt="Cutting aluminium" loading="lazy"></a>
+   <a href="img/p12.jpg"><img src="img/p12.jpg" alt="Workshop" loading="lazy"></a>
+   <a href="img/p17.jpg"><img src="img/p17.jpg" alt="Sliding doors" loading="lazy"></a>
+   <a href="img/p19.jpg"><img src="img/p19.jpg" alt="Finished frames" loading="lazy"></a>
+   <a href="img/p03.jpg"><img src="img/p03.jpg" alt="Shop with accessible ramp" loading="lazy"></a>
+   <a href="img/p14.jpg"><img src="img/p14.jpg" alt="Glass cutting table" loading="lazy"></a>
+   <a href="img/p01.jpg"><img src="img/p01.jpg" alt="Glazing project" loading="lazy"></a>
+  </div>
+ </div>
+</section>
+
+<section class="info" id="info">
+ <div class="wrap">
+  <div class="center rv">
+   <div class="eyebrow" style="color:#ff8b90">Good to know</div>
+   <h2>Easy to visit. Easy to pay.</h2>
+   <p class="lead">We want everyone to be able to walk in and get what they need.</p>
+  </div>
+  <div class="cards">
+   <div class="box rv">
+    <h3><svg class="i"><use href="#wheel"/></svg>Accessibility</h3>
+    <ul>
+     <li><svg class="i"><use href="#car"/></svg>Wheelchair-accessible car park</li>
+     <li><svg class="i"><use href="#seat"/></svg>Wheelchair-accessible seating</li>
+    </ul>
+   </div>
+   <div class="box rv">
+    <h3><svg class="i"><use href="#card"/></svg>Payments</h3>
+    <ul>
+     <li><svg class="i"><use href="#card"/></svg>Credit cards</li>
+     <li><svg class="i"><use href="#card"/></svg>Debit cards</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="center rv">
+   <div class="eyebrow">Get in touch</div>
+   <h2>Contact &amp; Location</h2>
+   <p class="lead">Call, WhatsApp or email us for a free quote – or come and see us at 636 Trichardt Rd, Beyers Park, Boksburg.</p>
+  </div>
+  <div class="cgrid">
+   <div class="clist rv">
+    <a class="crow" href="tel:0631210389"><span class="ci r"><svg class="i"><use href="#phone"/></svg></span><span><small>Call us</small><b>063 121 0389</b></span></a>
+    <a class="crow" href="tel:0645412204"><span class="ci r"><svg class="i"><use href="#phone"/></svg></span><span><small>Call us</small><b>064 541 2204</b></span></a>
+    <a class="crow" href="https://wa.me/27631210389" target="_blank" rel="noopener"><span class="ci g"><svg class="i f"><use href="#wa"/></svg></span><span><small>WhatsApp</small><b>063 121 0389</b></span></a>
+    <a class="crow" href="mailto:rasprojects063@gmail.com"><span class="ci"><svg class="i"><use href="#mail"/></svg></span><span><small>Email</small><b>rasprojects063@gmail.com</b></span></a>
+    <a class="crow" href="https://maps.app.goo.gl/Z5QetHGnD6jTeL2G7" target="_blank" rel="noopener"><span class="ci"><svg class="i"><use href="#pin"/></svg></span><span><small>Visit us</small><b>636 Trichardt Rd, Beyers Park, Boksburg, 1459</b></span></a>
+   </div>
+   <div class="map rv">
+    <div>
+     <div class="pin"><svg class="i"><use href="#pin"/></svg></div>
+     <h3>RAS Glass &amp; Aluminium</h3>
+     <p>636 Trichardt Rd, Beyers Park, Boksburg, 1459</p>
+     <a class="btn red" href="https://maps.app.goo.gl/Z5QetHGnD6jTeL2G7" target="_blank" rel="noopener"><svg class="i"><use href="#pin"/></svg>Get directions</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <img src="img/favicon-512.png" alt="RAS logo">
+  <b>RAS Glass &amp; Aluminium</b>
+  <p style="margin:10px 0 0">636 Trichardt Rd, Beyers Park, Boksburg, 1459</p>
+  <div class="lk"><a href="tel:0631210389">063 121 0389</a><a href="tel:0645412204">064 541 2204</a><a href="mailto:rasprojects063@gmail.com">rasprojects063@gmail.com</a></div>
+  <small>© <span id="yr"></span> RAS Glass &amp; Aluminium. All rights reserved.</small>
+ </div>
+</footer>
+
+<a class="fab" href="https://wa.me/27631210389" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i f"><use href="#wa"/></svg></a>
+
+<div class="lb" id="lb"><button class="x" id="lx">✕</button><button class="p" id="lp">‹</button><img id="li" alt=""><button class="n" id="ln">›</button></div>
+
+<script>
+(function(){
+var hd=document.getElementById('hd');
+function s(){hd.classList.toggle('s',window.scrollY>40)}s();addEventListener('scroll',s,{passive:true});
+var m=document.getElementById('menu');
+document.getElementById('bg').onclick=function(){m.classList.toggle('o')};
+m.addEventListener('click',function(e){if(e.target.tagName==='A')m.classList.remove('o')});
+document.getElementById('yr').textContent=new Date().getFullYear();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('v');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+var links=[].slice.call(document.querySelectorAll('#gal a')),idx=0,lb=document.getElementById('lb'),li=document.getElementById('li');
+function show(i){idx=(i+links.length)%links.length;li.src=links[idx].getAttribute('href');lb.classList.add('o')}
+links.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();show(i)})});
+document.getElementById('lx').onclick=function(){lb.classList.remove('o')};
+document.getElementById('lp').onclick=function(){show(idx-1)};
+document.getElementById('ln').onclick=function(){show(idx+1)};
+lb.addEventListener('click',function(e){if(e.target===lb)lb.classList.remove('o')});
+addEventListener('keydown',function(e){if(!lb.classList.contains('o'))return;if(e.key==='Escape')lb.classList.remove('o');if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
+})();
+</script>
+</body>
+</html>
